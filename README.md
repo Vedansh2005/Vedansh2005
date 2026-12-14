@@ -11,13 +11,13 @@ Ex-intern at **Persistent Systems** (NLP), **iMeta Technologies** (blockchain) a
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [SatyaScan](https://github.com/Vedansh2005/SatyaScan-VD) | Offline AI platform for border and immigration checks: document forensics, face verification, MRZ checksums and blockchain-anchored audit logs | Python, PyTorch, OpenCV, Streamlit |
-| [Kilowatt PIM Intelligence](https://github.com/Vedansh2005/kilowott) | Product information management with live WooCommerce sync and agentic AI (Kilowatt Hackathon 2026) | FastAPI, React, TypeScript |
 | [TalentAI](https://github.com/Vedansh2005/persistent-trial) | AI résumé analyzer and job matcher: PDF parsing, ATS score, skill-gap analysis | FastAPI, spaCy, Sentence-Transformers, React |
 | [LinkedIn Lead Qualifier](https://github.com/Vedansh2005/Lead-filtration-) | Filters LinkedIn prospects from a CSV and tags qualified leads by product category | FastAPI, Selenium, React |
+| [IndiaMART Lead Scraper](https://github.com/Vedansh2005/Indiamart-Scraper-final) | Extracts business leads from IndiaMART by product keyword, scores them for relevance and exports CSV | Python, Selenium |
 | [Blockchain trial](https://github.com/Vedansh2005/blockchain-imeta-trial) | Local Ethereum workflow: Hardhat contracts, tests and a MetaMask Web3 front end | Solidity, Hardhat, JavaScript |
-| [Taal Chakra website](https://github.com/Vedansh2005/TaalChakra) | Official website for a Goan Indian classical music group | React, TypeScript, Tailwind CSS |
+| [TeamFlow](https://github.com/Vedansh2005/Project-Assignment-for-Teams) | Team project allocation with skill-match scoring, workload balancing and a Kanban board | TypeScript, React |
 
-More: [TeamFlow](https://github.com/Vedansh2005/Project-Assignment-for-Teams) · [IndiaMART Lead Scraper](https://github.com/Vedansh2005/Indiamart-Scraper-final) · [Rezevo](https://github.com/Vedansh2005/rezevo-manager) · [Mental Health Support App (SIH)](https://github.com/Vedansh2005/Mental-Heath-SIH)
+More: [Rezevo](https://github.com/Vedansh2005/rezevo-manager) · [Mental Health Support App (SIH)](https://github.com/Vedansh2005/Mental-Heath-SIH)
 
 ## Tech stack
 
