@@ -1,32 +1,41 @@
-# Hi, I'm Vedansh Dhargalkar 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Vedansh Dhargalkar: Computer Engineer in Goa, India. I build AI tools, blockchain pipelines and full-stack apps.">
+</p>
 
-**Computer Engineering student (SGPA 9.2) in Goa, India. I build AI tools, blockchain apps and full-stack products.**
+<p align="center">
+  <a href="https://www.vedanshdhargalkar.online"><img src="https://img.shields.io/badge/Portfolio-vedanshdhargalkar.online-6F8BFF?style=for-the-badge&labelColor=0C1533" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vedansh-dhargalkar/"><img src="https://img.shields.io/badge/LinkedIn-vedansh--dhargalkar-6F8BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0C1533" alt="LinkedIn"></a>
+  <a href="mailto:vedanshdhargalkar03@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-FFC83D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0C1533" alt="Email"></a>
+  <a href="https://www.vedanshdhargalkar.online/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-6F8BFF?style=for-the-badge&labelColor=0C1533" alt="Résumé"></a>
+</p>
 
-Ex-intern at **Persistent Systems** (NLP), **iMeta Technologies** (blockchain) and **SourceSync Solutions** (automation). Open to full-time roles in software engineering, AI, blockchain and data analytics.
+<img src="assets/stats.svg" width="100%" alt="9.2 SGPA · 3 industry internships · 200+ students taught robotics and AI · 30+ public repositories">
 
-🌐 [vedanshdhargalkar.online](https://www.vedanshdhargalkar.online) · 💼 [LinkedIn](https://www.linkedin.com/in/vedansh-dhargalkar/) · ✉️ [vedanshdhargalkar03@gmail.com](mailto:vedanshdhargalkar03@gmail.com)
+### Experience
 
-## Featured projects
+**Persistent Systems** · Software Development Intern: NLP recruitment app with MiniLM sentence embeddings, deployed on AWS  
+**iMeta Technologies** · Blockchain Developer Intern: smart contracts on Ethereum and BNB Chain, custom token deployed live  
+**SourceSync Solutions** · Software & Automation Intern: LinkedIn and IndiaMART lead pipelines with Python, Selenium and local LLMs
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [SatyaScan](https://github.com/Vedansh2005/SatyaScan-VD) | Offline AI platform for border and immigration checks: document forensics, face verification, MRZ checksums and blockchain-anchored audit logs | Python, PyTorch, OpenCV, Streamlit |
-| [TalentAI](https://github.com/Vedansh2005/persistent-trial) | AI résumé analyzer and job matcher: PDF parsing, ATS score, skill-gap analysis | FastAPI, spaCy, Sentence-Transformers, React |
-| [LinkedIn Lead Qualifier](https://github.com/Vedansh2005/Lead-filtration-) | Filters LinkedIn prospects from a CSV and tags qualified leads by product category | FastAPI, Selenium, React |
-| [IndiaMART Lead Scraper](https://github.com/Vedansh2005/Indiamart-Scraper-final) | Extracts business leads from IndiaMART by product keyword, scores them for relevance and exports CSV | Python, Selenium |
-| [Blockchain trial](https://github.com/Vedansh2005/blockchain-imeta-trial) | Local Ethereum workflow: Hardhat contracts, tests and a MetaMask Web3 front end | Solidity, Hardhat, JavaScript |
-| [TeamFlow](https://github.com/Vedansh2005/Project-Assignment-for-Teams) | Team project allocation with skill-match scoring, workload balancing and a Kanban board | TypeScript, React |
+### Featured work
 
-More: [Rezevo](https://github.com/Vedansh2005/rezevo-manager) · [Mental Health Support App (SIH)](https://github.com/Vedansh2005/Mental-Heath-SIH)
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Vedansh2005/SatyaScan-VD"><img src="assets/card-satyascan.svg" width="100%" alt="SatyaScan"></a></td>
+    <td width="50%"><a href="https://github.com/Vedansh2005/persistent-trial"><img src="assets/card-talentai.svg" width="100%" alt="TalentAI"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Vedansh2005/Lead-filtration-"><img src="assets/card-leadqualifier.svg" width="100%" alt="LinkedIn Lead Qualifier"></a></td>
+    <td width="50%"><a href="https://github.com/Vedansh2005/Indiamart-Scraper-final"><img src="assets/card-indiamart.svg" width="100%" alt="IndiaMART Lead Scraper"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Vedansh2005/blockchain-imeta-trial"><img src="assets/card-blockchain.svg" width="100%" alt="Blockchain trial"></a></td>
+    <td width="50%"><a href="https://github.com/Vedansh2005/Project-Assignment-for-Teams"><img src="assets/card-teamflow.svg" width="100%" alt="TeamFlow"></a></td>
+  </tr>
+</table>
 
-## Tech stack
+### Stack
 
-- **Languages:** Python · JavaScript · TypeScript · C/C++ · Java · SQL · R · PHP
-- **AI & data:** NLP · LLMs · RAG · PyTorch · spaCy · pandas · Tableau
-- **Web:** React · Next.js · Node.js · Express · FastAPI · Tailwind CSS
-- **Blockchain:** Solidity · Hardhat · Web3.js · Ethereum
-- **Data & DevOps:** PostgreSQL · MySQL · MongoDB · Redis · Docker · AWS · Git · Linux
+<img src="assets/stack.svg" width="100%" alt="Python, JavaScript, TypeScript, C/C++, Java, SQL, R · NLP, LLMs, RAG, PyTorch, spaCy, pandas, Tableau · React, Next.js, Node.js, Express, FastAPI, Tailwind · Solidity, Hardhat, Web3.js, Ethereum · PostgreSQL, MongoDB, Redis, Docker, AWS, Linux">
 
-## GitHub stats
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vedansh2005&layout=compact&theme=dark&hide_border=true)
+<p align="center"><sub>The yellow dot up top is a line-follower robot. I build and race those too.</sub></p>
