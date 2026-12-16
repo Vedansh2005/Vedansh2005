@@ -1,41 +1,31 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Vedansh Dhargalkar: Computer Engineer in Goa, India. I build AI tools, blockchain pipelines and full-stack apps.">
+  <img src="assets/hero.svg" width="100%" alt="Vedansh Dhargalkar. Computer Engineering student / AI and blockchain / full-stack.">
 </p>
 
 <p align="center">
-  <a href="https://www.vedanshdhargalkar.online"><img src="https://img.shields.io/badge/Portfolio-vedanshdhargalkar.online-6F8BFF?style=for-the-badge&labelColor=0C1533" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vedansh-dhargalkar/"><img src="https://img.shields.io/badge/LinkedIn-vedansh--dhargalkar-6F8BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0C1533" alt="LinkedIn"></a>
-  <a href="mailto:vedanshdhargalkar03@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-FFC83D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0C1533" alt="Email"></a>
-  <a href="https://www.vedanshdhargalkar.online/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-6F8BFF?style=for-the-badge&labelColor=0C1533" alt="Résumé"></a>
+  <img src="assets/about.svg" width="100%" alt="I build AI tools, blockchain pipelines and full-stack apps. Ex-intern at Persistent Systems, iMeta and SourceSync. SGPA 9.2 in Computer Engineering. Computer Engineering student at Agnel Institute of Engineering and Management, Goa. I built an NLP recruitment app at Persistent Systems, smart contracts at iMeta and lead-generation pipelines at SourceSync. Here you&#x27;ll find AI tools, scrapers, Web3 experiments and full-stack apps. Right now: looking for a full-time role in software development, and taking on projects and contracts.">
 </p>
 
-<img src="assets/stats.svg" width="100%" alt="9.2 SGPA · 3 industry internships · 200+ students taught robotics and AI · 30+ public repositories">
+<p align="center">
+  <a href="https://www.linkedin.com/in/vedansh-dhargalkar/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/vedansh-dhargalkar"></a>
+  <a href="https://www.vedanshdhargalkar.online"><img src="assets/link-2.svg" width="48%" alt="Portfolio vedanshdhargalkar.online"></a>
+</p>
 
-### Experience
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-**Persistent Systems** · Software Development Intern: NLP recruitment app with MiniLM sentence embeddings, deployed on AWS  
-**iMeta Technologies** · Blockchain Developer Intern: smart contracts on Ethereum and BNB Chain, custom token deployed live  
-**SourceSync Solutions** · Software & Automation Intern: LinkedIn and IndiaMART lead pipelines with Python, Selenium and local LLMs
+<p align="center">
+  <a href="https://github.com/Vedansh2005/SatyaScan-VD"><img src="assets/project-1.svg" width="49%" alt="SatyaScan-VD: Offline AI for border checks: document forensics, face match, audit logs."></a>
+  <a href="https://github.com/Vedansh2005/persistent-trial"><img src="assets/project-2.svg" width="49%" alt="persistent-trial: TalentAI: résumé analyzer and job matcher with ATS scoring and skill-gap analysis."></a>
+  <a href="https://github.com/Vedansh2005/Lead-filtration-"><img src="assets/project-3.svg" width="49%" alt="Lead-filtration-: Filters LinkedIn prospects from a CSV and tags qualified leads by product category."></a>
+  <a href="https://github.com/Vedansh2005/blockchain-imeta-trial"><img src="assets/project-4.svg" width="49%" alt="blockchain-imeta-trial: Local Ethereum workflow: Hardhat smart contracts, tests and a MetaMask Web3 front end."></a>
+</p>
 
-### Featured work
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Vedansh2005's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Vedansh2005/SatyaScan-VD"><img src="assets/card-satyascan.svg" width="100%" alt="SatyaScan"></a></td>
-    <td width="50%"><a href="https://github.com/Vedansh2005/persistent-trial"><img src="assets/card-talentai.svg" width="100%" alt="TalentAI"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Vedansh2005/Lead-filtration-"><img src="assets/card-leadqualifier.svg" width="100%" alt="LinkedIn Lead Qualifier"></a></td>
-    <td width="50%"><a href="https://github.com/Vedansh2005/Indiamart-Scraper-final"><img src="assets/card-indiamart.svg" width="100%" alt="IndiaMART Lead Scraper"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Vedansh2005/blockchain-imeta-trial"><img src="assets/card-blockchain.svg" width="100%" alt="Blockchain trial"></a></td>
-    <td width="50%"><a href="https://github.com/Vedansh2005/Project-Assignment-for-Teams"><img src="assets/card-teamflow.svg" width="100%" alt="TeamFlow"></a></td>
-  </tr>
-</table>
-
-### Stack
-
-<img src="assets/stack.svg" width="100%" alt="Python, JavaScript, TypeScript, C/C++, Java, SQL, R · NLP, LLMs, RAG, PyTorch, spaCy, pandas, Tableau · React, Next.js, Node.js, Express, FastAPI, Tailwind · Solidity, Hardhat, Web3.js, Ethereum · PostgreSQL, MongoDB, Redis, Docker, AWS, Linux">
-
-<p align="center"><sub>The yellow dot up top is a line-follower robot. I build and race those too.</sub></p>
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Vedansh2005's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
