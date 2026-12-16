@@ -1,0 +1,62 @@
+{
+  "username": "Vedansh2005",
+  "name": "Vedansh Dhargalkar",
+  "accent": "#6F8BFF",
+  "roles": [
+    "Computer Engineering student",
+    "AI and blockchain",
+    "full-stack"
+  ],
+  "chips": [
+    "Goa, India",
+    "open to full-time roles"
+  ],
+  "headlines": [
+    "I build AI tools, blockchain pipelines and full-stack apps.",
+    "Ex-intern at Persistent Systems, iMeta and SourceSync.",
+    "SGPA 9.2 in Computer Engineering."
+  ],
+  "about": "Computer Engineering student at Agnel Institute of Engineering and Management, Goa. I built an NLP recruitment app at Persistent Systems, smart contracts at iMeta and lead-generation pipelines at SourceSync. Here you'll find AI tools, scrapers, Web3 experiments and full-stack apps.",
+  "now": "looking for a full-time role in software development, and taking on projects and contracts.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/vedansh-dhargalkar",
+      "url": "https://www.linkedin.com/in/vedansh-dhargalkar/"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "vedanshdhargalkar.online",
+      "url": "https://www.vedanshdhargalkar.online"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "SatyaScan-VD",
+      "description": "Offline AI for border checks: document forensics, face match, audit logs.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "persistent-trial",
+      "description": "TalentAI: résumé analyzer and job matcher with ATS scoring and skill-gap analysis.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Lead-filtration-",
+      "description": "Filters LinkedIn prospects from a CSV and tags qualified leads by product category.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "blockchain-imeta-trial",
+      "description": "Local Ethereum workflow: Hardhat smart contracts, tests and a MetaMask Web3 front end.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ]
+}
