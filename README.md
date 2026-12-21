@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/Vedansh2005/SatyaScan-VD"><img src="assets/project-1.svg" width="49%" alt="SatyaScan-VD: Offline AI for border checks: document forensics, face match, audit logs."></a>
-  <a href="https://github.com/Vedansh2005/persistent-trial"><img src="assets/project-2.svg" width="49%" alt="persistent-trial: TalentAI: résumé analyzer and job matcher with ATS scoring and skill-gap analysis."></a>
+  <a href="https://github.com/Vedansh2005/ironsight"><img src="assets/project-2.svg" width="49%" alt="ironsight: eBPF runtime security agent for Linux in Rust: streams kernel exec events as JSON."></a>
   <a href="https://github.com/Vedansh2005/Lead-filtration-"><img src="assets/project-3.svg" width="49%" alt="Lead-filtration-: Filters LinkedIn prospects from a CSV and tags qualified leads by product category."></a>
   <a href="https://github.com/Vedansh2005/blockchain-imeta-trial"><img src="assets/project-4.svg" width="49%" alt="blockchain-imeta-trial: Local Ethereum workflow: Hardhat smart contracts, tests and a MetaMask Web3 front end."></a>
 </p>

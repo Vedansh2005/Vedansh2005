@@ -41,10 +41,10 @@
       "language_color": "#3572A5"
     },
     {
-      "repo": "persistent-trial",
-      "description": "TalentAI: résumé analyzer and job matcher with ATS scoring and skill-gap analysis.",
-      "language": "Python",
-      "language_color": "#3572A5"
+      "repo": "ironsight",
+      "description": "eBPF runtime security agent for Linux in Rust: streams kernel exec events as JSON.",
+      "language": "Rust",
+      "language_color": "#dea584"
     },
     {
       "repo": "Lead-filtration-",
